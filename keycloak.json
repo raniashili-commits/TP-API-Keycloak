@@ -1,0 +1,11 @@
+{
+  "realm": "api-realm",
+  "auth-server-url": "http://localhost:8080/",
+  "ssl-required": "external",
+  "resource": "api-personne",
+  "verify-token-audience": true,
+  "credentials": {
+    "secret": "pAxcHyYlSz8b1GSIrck7L249BVwzc6lB"
+  },
+  "confidential-port": 0
+}
